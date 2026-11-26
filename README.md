@@ -11,6 +11,10 @@
 
 Estudante de Engenharia da Computação (9º período, FAESA) e estagiário de engenharia de software na automação da Laminação de Tiras a Quente da ArcelorMittal Tubarão, em sistemas de Nível 2: a camada que liga o controle da planta à gestão da produção. Em paralelo, estudo Engenharia de Dados.
 
+### ■ Tecnologias
+
+<img src="assets/tecnologias.svg" alt="Tecnologias: C, C++, C#, VB6, Java, SQL, Databricks, Tru64 UNIX, Windows; estudos e projetos: Arduino, ESP32, DataCamp" width="100%">
+
 ### ■ No estágio
 
 | Onde | O quê |
@@ -36,6 +40,10 @@ Detalhes e fotos em [enricomontova.github.io/projetos](https://enricomontova.git
 
 Trilha de Engenharia de Dados na DataCamp: Intermediate SQL, Introduction to Databricks, Introduction to Shell, Understanding Data Engineering.
 
+### ■ Atividade
+
+<img src="assets/atividade.svg" alt="Atividade no GitHub nos últimos 12 meses" width="100%">
+
 <br>
 
 <details id="english">
@@ -50,6 +58,10 @@ Trilha de Engenharia de Dados na DataCamp: Intermediate SQL, Introduction to Dat
 #### ■ About
 
 Computer Engineering student (9th semester, FAESA) and software engineering intern in Hot Strip Mill automation at ArcelorMittal Tubarão, working on Level 2 systems: the layer that connects plant control to production management. Alongside it, I study Data Engineering.
+
+#### ■ Technologies
+
+<img src="assets/tecnologias.svg" alt="Technologies: C, C++, C#, VB6, Java, SQL, Databricks, Tru64 UNIX, Windows; studies and projects: Arduino, ESP32, DataCamp" width="100%">
 
 #### ■ At the internship
 
@@ -73,6 +85,10 @@ Computer Engineering student (9th semester, FAESA) and software engineering inte
 #### ■ Currently studying
 
 DataCamp's Data Engineering track: Intermediate SQL, Introduction to Databricks, Introduction to Shell, Understanding Data Engineering.
+
+#### ■ Activity
+
+<img src="assets/atividade.svg" alt="GitHub activity over the last 12 months" width="100%">
 
 </details>
 
