@@ -1,16 +1,81 @@
-## About me:
-- 🔷 Age: 21;
-- 🎓 Education: Computer Engineering, 6th semester at FAESA;
-- 💼 Current job: JOVEM APRENDIZ - GOL LINHAS AÉREAS, since: 01/07/2024;
-- 📌 Vitória - ES, Brazil.
+<a href="https://enricomontova.github.io/"><img src="assets/banner.svg" alt="Enrico Montovanelli: automação, software e dados" width="100%"></a>
 
-## My knowledge:
-<div style="display: inline_block"><br/> 
-    <img align="center" alt="C" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-    <img align="center" alt="python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-    <img align="center" alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=whit" />
-</div><br/>
+<p>
+<a href="https://enricomontova.github.io/"><code>&gt; site</code></a>&nbsp;&nbsp;
+<a href="https://enricomontova.github.io/carreira.html#curriculo"><code>&gt; currículo</code></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/enricomontovanelli/"><code>&gt; linkedin ↗</code></a>&nbsp;&nbsp;
+<a href="#english"><code>&gt; english</code></a>
+</p>
 
-| <a href="https://github.com/EnricoMontova/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=EnricoMontova&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="Enrico's github stats" /></a> | <a href="https://github.com/EnricoMontova/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnricoMontova&layout=donut&theme=transparent&hide_border=true" /></a> |
-| ------------- | ------------- |
-Keep focus, learn everyday.
+### ■ Sobre
+
+Estudante de Engenharia da Computação (9º período, FAESA) e estagiário de engenharia de software na automação da Laminação de Tiras a Quente da ArcelorMittal Tubarão, em sistemas de Nível 2: a camada que liga o controle da planta à gestão da produção. Em paralelo, estudo Engenharia de Dados.
+
+### ■ No estágio
+
+| Onde | O quê |
+|---|---|
+| `C/C++` em Tru64 UNIX | lógica do processo da laminação |
+| `VB6` em Windows XP | telas de operação (estação remota) |
+| `C#` com Visual Studio 2022 | novas telas de operação |
+| `Java` e `SQL` | envio de dados do processo ao data lake |
+| `SQL` e `Databricks` | dashboards e análises de BI |
+
+### ■ Projetos da faculdade
+
+| Projeto | Resumo | Tecnologias |
+|---|---|---|
+| Drone com Sistemas Embarcados | controle de voo e estabilidade, controle remoto sem fio | ESP32, MPU6050, C/C++, PID |
+| Carrinho de Controle Remoto | apresentado no ESX 2025, pilotado pelo público pelo celular | Arduino, Bluetooth HC-05, C/C++ |
+| Detecção de Incêndios IoT | monitoramento de temperatura e gases | Arduino, MQ-135, MLX90614, C/C++ |
+| Balança Digital com Arduino | balança pela Lei de Hooke | Arduino UNO, HC-SR04, LCD 16x2 |
+
+Detalhes e fotos em [enricomontova.github.io/projetos](https://enricomontova.github.io/projetos.html).
+
+### ■ Estudando agora
+
+Trilha de Engenharia de Dados na DataCamp: Intermediate SQL, Introduction to Databricks, Introduction to Shell, Understanding Data Engineering.
+
+<br>
+
+<details id="english">
+<summary><b>English</b></summary>
+
+<br>
+
+<a href="https://enricomontova.github.io/?lang=en"><code>&gt; website</code></a>&nbsp;&nbsp;
+<a href="https://enricomontova.github.io/carreira.html?lang=en#curriculo"><code>&gt; resume</code></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/enricomontovanelli/"><code>&gt; linkedin ↗</code></a>
+
+#### ■ About
+
+Computer Engineering student (9th semester, FAESA) and software engineering intern in Hot Strip Mill automation at ArcelorMittal Tubarão, working on Level 2 systems: the layer that connects plant control to production management. Alongside it, I study Data Engineering.
+
+#### ■ At the internship
+
+| Stack | What |
+|---|---|
+| `C/C++` on Tru64 UNIX | mill process logic |
+| `VB6` on Windows XP | operator screens (remote station) |
+| `C#` with Visual Studio 2022 | new operator screens |
+| `Java` and `SQL` | process data feed to the data lake |
+| `SQL` and `Databricks` | BI dashboards and analyses |
+
+#### ■ University projects
+
+| Project | Summary | Stack |
+|---|---|---|
+| Drone with Embedded Systems | flight control and stabilization, wireless remote control | ESP32, MPU6050, C/C++, PID |
+| Remote-Controlled Car | shown at ESX 2025, driven by visitors from their phones | Arduino, Bluetooth HC-05, C/C++ |
+| IoT Fire Detection | temperature and gas monitoring | Arduino, MQ-135, MLX90614, C/C++ |
+| Arduino Digital Scale | scale based on Hooke's law | Arduino UNO, HC-SR04, 16x2 LCD |
+
+#### ■ Currently studying
+
+DataCamp's Data Engineering track: Intermediate SQL, Introduction to Databricks, Introduction to Shell, Understanding Data Engineering.
+
+</details>
+
+<br>
+
+<a href="https://enricomontova.github.io/"><img src="assets/rodape.svg" alt="enricomontova.github.io" width="100%"></a>
